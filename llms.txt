@@ -1,0 +1,22 @@
+# Sunburst Cooling & Heating (AZ Botsmith demo)
+
+> Fictional Mesa, Arizona HVAC company used as the "After" example in AZ Botsmith's before-and-after website case study. Not a real business.
+
+- Phone: (480) 555-0142 (demo number)
+- Email: demo@azbotsmith.com
+- Address: 1234 W Demo Road, Mesa, AZ 85201
+- Service area: Mesa, Gilbert, Chandler, Tempe, Apache Junction
+- Hours: Mon-Fri 7am-6pm, Sat 8am-2pm, Sun closed; emergency service 24/7
+
+## Services and pricing
+
+- AC tune-up (21-point check): $89
+- 24/7 emergency AC repair: quoted before work
+- Duct cleaning & filter service: $199
+- Full system replacement: free estimate
+
+## Pages
+
+- [Home](https://after.azbotsmith.com/): services, pricing, service area, FAQ and callback form
+- [Before version](https://before.azbotsmith.com/): the same company before the AZ Botsmith rebuild
+- [AZ Botsmith](https://azbotsmith.com/): the studio behind this demo
